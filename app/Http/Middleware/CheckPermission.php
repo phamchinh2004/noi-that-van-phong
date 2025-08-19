@@ -37,7 +37,6 @@ class CheckPermission
             return redirect()->route('admin.dashboard')->with(['statusError' => 'Bạn không có quyền truy cập chức năng này.']);
         }
 
-
         return $next($request);
     }
 }

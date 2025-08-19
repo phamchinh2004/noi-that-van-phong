@@ -167,7 +167,11 @@
 
     @yield('script-libs')
     <script>
-          let userId = {{auth()->id()}};
+        let userId = {
+            {
+                auth() - > id()
+            }
+        };
     </script>
 
     @vite('resources/js/banUserRealtime.js')

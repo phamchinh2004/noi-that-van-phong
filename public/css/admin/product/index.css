@@ -18,14 +18,6 @@ td {
     -ms-user-select: none;
 }
 
-/* .scroll-x {
-    overflow-x: auto;
-    scrollbar-color: transparent transparent;
-}
-
-.scroll-x::-webkit-scrollbar {
-    display: none;
-} */
 
 .fs-12 {
     font-size: 12px;
