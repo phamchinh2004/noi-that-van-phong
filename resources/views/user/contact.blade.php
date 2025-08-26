@@ -43,7 +43,7 @@
                                 <div class="icon-box"> <i class="iconsax" data-icon="mail"></i></div>
                                 <div class="contact-box">
                                     <h6>Địa Chỉ Email</h6>
-                                    <p>contact@beesfashion.com</p>
+                                    <p>contact@noithatvanphong.com</p>
                                 </div>
                             </div>
                         </div>
@@ -52,7 +52,7 @@
                                 <div class="icon-box"><i class="iconsax" data-icon="location"></i></div>
                                 <div class="contact-box">
                                     <h6>Địa Chỉ Khác</h6>
-                                    <p>FPT Polytechnic Hà Nội</p>
+                                    <p>ĐH Đông Á Hà Nội</p>
                                 </div>
                             </div>
                         </div>
@@ -61,7 +61,7 @@
                                 <div class="icon-box"> <i class="iconsax" data-icon="map-1"></i></div>
                                 <div class="contact-box">
                                     <h6>Văn Phòng</h6>
-                                    <p>FPT Polytechnic</p>
+                                    <p>ĐH Đông Á</p>
                                 </div>
                             </div>
                         </div>

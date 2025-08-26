@@ -29,7 +29,7 @@
                 <div class="col-xxl-4 col-lg-6 mx-auto">
                     <div class="log-in-box">
                         <div class="log-in-title">
-                            <h4>Chào mừng đến với BeesFashion</h4>
+                            <h4>Chào mừng đến với nội thất văn phòng</h4>
                             <p>Tạo tài khoản mới</p>
                         </div>
                         {{-- Form register --}}

@@ -13,8 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
 function createScroll(class_scroll) {
     const container = document.querySelector(class_scroll);
     if (container) {
-        return new PerfectScrollbar(container, {
-            suppressScrollX: true,
-        });
+        return new PerfectScrollbar(container);
     }
 }

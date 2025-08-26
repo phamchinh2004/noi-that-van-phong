@@ -60,7 +60,7 @@ class LoginController extends Controller
 
             Auth::login($user, true);
 
-            return redirect('/')->with('statusSuccess', 'Đăng nhập thành công! Chào mừng bạn đến với BeesFashion.');
+            return redirect('/')->with('statusSuccess', 'Đăng nhập thành công! Chào mừng bạn đến với nội thất văn phòng.');
         } catch (\Exception $e) {
             // Log::error('Google login error: ' . $e->getMessage());
             return redirect()->route('login')->with('statusError', 'Có lỗi xảy ra khi đăng nhập qua Google. Vui lòng thử lại sau.');
@@ -123,7 +123,7 @@ class LoginController extends Controller
                 return redirect()->intended('/admin');
             } else {
                 // Điều hướng đến trang người dùng nếu là member
-                session()->flash('statusSuccess', 'Đăng nhập thành công! Chào mừng bạn đến với BeesFashion.');
+                session()->flash('statusSuccess', 'Đăng nhập thành công! Chào mừng bạn đến với nội thất văn phòng.');
                 return redirect()->intended('/');
             }
         }

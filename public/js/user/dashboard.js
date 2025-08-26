@@ -435,7 +435,7 @@ function load_orders(list_orders, status_order = 0) {
             let productList = document.createElement('ul');
             let priceItem = document.createElement('li');
             let priceText = document.createElement('p');
-            priceText.textContent = 'Price : ';
+            priceText.textContent = 'Tổng tiền: ';
             let price = document.createElement('span');
             price.textContent = formatCurrency(order_item['total_payment']);
             priceItem.appendChild(priceText);
@@ -443,7 +443,7 @@ function load_orders(list_orders, status_order = 0) {
 
             let totalProductsItem = document.createElement('li');
             let totalProductsText = document.createElement('p');
-            totalProductsText.textContent = 'Total products : ';
+            totalProductsText.textContent = 'Tổng số sản phẩm: ';
             let totalProducts = document.createElement('span');
             totalProducts.textContent = order_item['order_details'].length;
             totalProductsItem.appendChild(totalProductsText);
@@ -451,7 +451,7 @@ function load_orders(list_orders, status_order = 0) {
 
             let orderIdItem = document.createElement('li');
             let orderIdText = document.createElement('p');
-            orderIdText.textContent = 'Order Id :';
+            orderIdText.textContent = 'ID đơn hàng: ';
             let orderId = document.createElement('span');
             orderId.textContent = order_item['id'];
             orderIdItem.appendChild(orderIdText);
@@ -1239,6 +1239,7 @@ async function loadListProductInOrderDetail(get_all_status_of_order, order_detai
 
     //Cột 1: Index
     const indexCell = document.createElement("td");
+    indexCell.style.minWidth = "0";
     const spanIndexCell = document.createElement("span");
     spanIndexCell.textContent = index;
     indexCell.appendChild(spanIndexCell);
@@ -1264,10 +1265,17 @@ async function loadListProductInOrderDetail(get_all_status_of_order, order_detai
 
     const productTitle = document.createElement("h5");
     productTitle.classList.add("fs-12");
-    productTitle.textContent = order_detail_item['product_variant']['product']['name'].substring(0, 20) + "...";
+    productTitle.style.whiteSpace = "wrap";
+    productTitle.style.textAlign = "left";
+    const name = order_detail_item['product_variant']['product']['name'];
+    productTitle.textContent = name.length > 50
+        ? name.substring(0, 50) + "..."
+        : name;
 
     const sizeSpan = document.createElement("span");
     sizeSpan.classList.add("fs-12");
+    sizeSpan.style.whiteSpace = "wrap";
+    sizeSpan.style.textAlign = "left";
     sizeSpan.textContent = order_detail_item['product_variant']['name'];
 
     // Gắn các phần tử con vào cartBoxDiv

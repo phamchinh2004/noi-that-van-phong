@@ -18,25 +18,27 @@ class HomeMiddleware
     public function handle(Request $request, Closure $next): Response
     {
         $firstCategory = Category::where('fixed', 0)->first();
-        $search = Product::whereHas('categories', function ($query) use ($firstCategory) {
-            $query->where('categories.id', $firstCategory->id);
-        })
-            ->with(['product_files', 'product_variants', 'product_variants.product_votes.user'])
-            ->limit(6)
-            ->get()
-            ->map(function ($search) {
-                $activeImage = $search->product_files->where('is_default', 1)->first();
-                $inactiveImage = $search->product_files->where('is_default', 0)->first();
-                $search->active_image = $activeImage ? $activeImage->file_name : null;
-                $search->inactive_image = $inactiveImage ? $inactiveImage->file_name : null;
-                $search->priceRange = $search->getPriceRange();
+        $search = null;
+        if ($firstCategory) {
+            $search = Product::whereHas('categories', function ($query) use ($firstCategory) {
+                $query->where('categories.id', $firstCategory->id);
+            })
+                ->with(['product_files', 'product_variants', 'product_variants.product_votes.user'])
+                ->limit(6)
+                ->get()
+                ->map(function ($search) {
+                    $activeImage = $search->product_files->where('is_default', 1)->first();
+                    $inactiveImage = $search->product_files->where('is_default', 0)->first();
+                    $search->active_image = $activeImage ? $activeImage->file_name : null;
+                    $search->inactive_image = $inactiveImage ? $inactiveImage->file_name : null;
+                    $search->priceRange = $search->getPriceRange();
 
-                return $search;
-            });
+                    return $search;
+                });
 
-        // Share the search data globally
-        view()->share('search', $search);
-
+            // Share the search data globally
+            view()->share('search', $search);
+        }
         return $next($request);
     }
 }

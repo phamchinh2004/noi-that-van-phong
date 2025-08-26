@@ -172,17 +172,18 @@ class ProductDetailController extends Controller
     private function getBestProducts($product)
     {
         $firstCategory = Category::where('fixed', 0)->first();
-
-        return Product::whereHas('categories', function ($query) use ($firstCategory) {
-            $query->where('categories.id', $firstCategory->id);
-        })
-            ->with(['product_files', 'product_variants', 'product_variants.product_votes.user'])
-            ->where('id', '!=', $product->id)
-            ->take(8)
-            ->get()
-            ->map(function ($bestProduct) {
-                return $this->formatProductForDisplay($bestProduct);
-            });
+        if ($firstCategory) {
+            return Product::whereHas('categories', function ($query) use ($firstCategory) {
+                $query->where('categories.id', $firstCategory->id);
+            })
+                ->with(['product_files', 'product_variants', 'product_variants.product_votes.user'])
+                ->where('id', '!=', $product->id)
+                ->take(8)
+                ->get()
+                ->map(function ($bestProduct) {
+                    return $this->formatProductForDisplay($bestProduct);
+                });
+        }
     }
 
     private function formatProductForDisplay($product)

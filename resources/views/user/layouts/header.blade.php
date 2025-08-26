@@ -40,8 +40,8 @@
                 <div class="col-12">
                     <div class="main-menu">
                         <a class="brand-logo" href="{{ route('/') }}"> <img class="img-fluid for-light"
-                                src="{{ asset('assets/images/logo/logo-Bee.png') }}" alt="logo"><img
-                                class="img-fluid for-dark" src="{{ asset('assets/images/logo/logo-Bee.png') }}"
+                                src="{{ asset('assets/images/logo.jpg') }}" alt="logo"><img
+                                class="img-fluid for-dark" src="{{ asset('assets/images/logo.jpg') }}"
                                 alt="logo"></a>
 
                         <nav id="main-nav">
@@ -132,7 +132,7 @@
                                 <li class="onhover-div">
                                     <a href="#"><i class="iconsax" data-icon="user-2"></i></a>
                                     <div class="login-register-box">
-                                        <h2>CHÀO MỪNG QUÝ KHÁCH<br>ĐẾN VỚI BEESFASHION</h2>
+                                        <h2>CHÀO MỪNG QUÝ KHÁCH<br>ĐẾN VỚI NỘI THẤT VĂN PHÒNG</h2>
                                         <p class="title-login">Đăng nhập tài khoản của Quý Khách</p>
                                         @if (Route::has('login'))
                                         <a class="btn-login" href="{{ route('login') }}">ĐĂNG NHẬP</a>

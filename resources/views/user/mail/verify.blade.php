@@ -19,7 +19,7 @@
         </div>
         <p>Nếu bạn không thực hiện đăng ký tài khoản, vui lòng bỏ qua email này.</p>
         <p>Trân trọng,</p>
-        <p>Đội ngũ hỗ trợ: BeesFahion</p>
+        <p>Đội ngũ hỗ trợ: Nội Thất Văn Phòng</p>
         <hr style="margin: 20px 0; border: none; border-top: 1px solid #ddd;">
         <p style="font-size: 12px; color: #888;">Nếu bạn gặp sự cố khi nhấp vào nút, vui lòng sao chép và dán liên kết sau vào trình duyệt:</p>
         <p style="font-size: 12px; color: #4CAF50;">{{ route('verifyEmail', ['token' => $token]) }}</p>

@@ -115,13 +115,13 @@
                                         <h6>Xin chào,
                                             <b>{{ Auth::user()->full_name ? Auth::user()->full_name : Auth::user()->username }}</b>
                                         </h6>
-                                        <p>Chào mừng bạn đến với BeesFashion, shop thời trang mang đến phong cách và sự
+                                        <p>Chào mừng bạn đến với nội thất văn phòng, shop nội thất mang đến phong cách và sự
                                             tự tin cho bạn!
                                             Bảng điều khiển của chúng tôi cung cấp thông tin chi tiết về các số liệu
                                             quan trọng,
                                             giúp bạn dễ dàng quản lý tài khoản, theo dõi đơn hàng, và khám phá các ưu
                                             đãi hấp dẫn.
-                                            Chúc bạn có trải nghiệm mua sắm thật tuyệt vời cùng BeesFashion!</p>
+                                            Chúc bạn có trải nghiệm mua sắm thật tuyệt vời cùng nội thất văn phòng!</p>
                                     </div>
                                     <div class="total-box">
                                         <div class="row gy-4">
@@ -431,7 +431,7 @@
                                                         <h4>Thông tin đơn hàng </h4>
                                                         <p>Hóa đơn đặt hàng đã được gửi đến tài khoản email đã đăng ký của bạn. Kiểm tra lại thông tin chi tiết đơn hàng của bạn
                                                         </p>
-                                                        <div class="order-table">
+                                                        <div class="order-table" style="overflow-x: auto;">
                                                             <div class="table-responsive theme-scrollbar list-product-scrollbar scroll-container" style="max-height:500px;">
                                                                 <table class="table table-hover">
                                                                     <thead class="position-sticky top-0">

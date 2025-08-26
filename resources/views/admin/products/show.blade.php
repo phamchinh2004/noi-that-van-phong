@@ -146,7 +146,7 @@ Chi tiết sản phẩm
                     </table>
                 </div>
                 <div>
-                    <h4>Product videos</h4>
+                    <h4>Video sản phẩm</h4>
                     @if ($productDetail->product_videos->isNotEmpty())
                     <div class="row row-cols-1 row-cols-lg-6">
                         @foreach ($productDetail->product_videos as $imageItem)
@@ -156,11 +156,11 @@ Chi tiết sản phẩm
                         @endforeach
                     </div>
                     @else
-                    <p>Not found any videos</p>
+                    <p>Sản phẩm này không có video nào</p>
                     @endif
                 </div>
                 <div>
-                    <h4>Product gallery</h4>
+                    <h4>Thư viện ảnh sản phẩm</h4>
                     @if ($productDetail->product_gallery->isNotEmpty())
                     <div class="row row-cols-1 row-cols-lg-6">
                         @foreach ($productDetail->product_gallery as $imageItem)
@@ -170,13 +170,13 @@ Chi tiết sản phẩm
                         @endforeach
                     </div>
                     @else
-                    <p>Not found any images</p>
+                    <p>Sản phẩm này không có ảnh nào</p>
                     @endif
                 </div>
             </div>
         </div>
         <div class="card-body scroll-x">
-            <h4>List variations</h4>
+            <h4>Danh sách sản phẩm biến thể</h4>
             <div class="table-responsive">
                 <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
                     <thead>

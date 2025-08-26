@@ -33,7 +33,7 @@
                                     <a class="btn btn-outline-primary btn-sm" href="{{ route('admin.products.index') }}">Xem chi tiết<i class="fas fa-arrow-right ml-1 fa-sm"></i></a>
                                 </div>
                                 <div class=" fa-2x text-primary">
-                                    <i class="fa-solid fa-shirt"></i>
+                                    <i class="fa-solid fa-couch"></i>
                                 </div>
                             </div>
                         </div>
@@ -225,7 +225,7 @@
                     <div class="card-header">
                         <h6 class="m-0 font-weight-bold text-primary">
                             <i class="fas fa-chart-bar me-1"></i>
-                            Doanh thu BeesFashion
+                            Doanh thu nội thất văn phòng
                         </h6>
                     </div>
                     <!-- Card Body -->

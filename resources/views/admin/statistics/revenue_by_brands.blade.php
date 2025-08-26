@@ -128,7 +128,7 @@
                                                                     <div class="h5 mb-0 font-weight-bold">{{ number_format($brandStat['total_products_sold']) }}</div>
                                                                 </div>
                                                                 <div class="fa-2x text-primary">
-                                                                    <i class="fa-solid fa-shirt"></i>
+                                                                    <i class="fa-solid fa-couch"></i>
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -204,7 +204,7 @@
                                                                                         <div class="h5 mb-0 font-weight-bold">{{ number_format($product['total_products_sold']) }}</div>
                                                                                     </div>
                                                                                     <div class="fa-2x text-primary">
-                                                                                        <i class="fa-solid fa-shirt"></i>
+                                                                                        <i class="fa-solid fa-couch"></i>
                                                                                     </div>
                                                                                 </div>
                                                                             </div>

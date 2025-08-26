@@ -6,12 +6,12 @@
                     <div class="col-xl-3 col-lg-4 col-md-6">
                         <div class="footer-content">
                             <div class="footer-logo"><a href="{{ route('/') }}"> <img class="img-fluid"
-                                        src="{{ asset('assets/images/logo/logo-Bee-white.png') }}" alt="Footer Logo"></a>
+                                        src="{{ asset('assets/images/logo.jpg') }}" alt="Footer Logo"></a>
                             </div>
                             <ul>
                                 <li>
                                     <i class="iconsax" data-icon="location"></i>
-                                    <h6>Tòa nhà FPT Polytechnic, 13 Trịnh Văn Bô, Xuân Phương, Nam Từ Liêm, Hà Nội</h6>
+                                    <h6>Tòa nhà Đại Học Đông Á, Trịnh Văn Bô, Xuân Phương, Nam Từ Liêm, Hà Nội</h6>
                                 </li>
                                 <li>
                                     <i class="iconsax" data-icon="phone-calling"></i>
@@ -19,7 +19,7 @@
                                 </li>
                                 <li>
                                     <i class="iconsax" data-icon="mail"></i>
-                                    <h6>contact@beesfashion.com</h6>
+                                    <h6>contact@noithatvanphong.com</h6>
                                 </li>
                             </ul>
                         </div>
@@ -28,7 +28,7 @@
                         <div class="footer-content">
                             <div>
                                 <div class="footer-title d-md-block">
-                                    <h5>Về BeesFahion</h5>
+                                    <h5>Về nội thất văn phòng</h5>
                                     <ul class="footer-details accordion-hidden">
                                         <li> <a class="nav" href="{{ route('/') }}">Chúng tôi là ai</a></li>
                                         <li> <a class="nav" href="#">Cam kết của chúng tôi</a></li>
@@ -79,7 +79,7 @@
                                     <ul class="footer-details accordion-hidden">
                                         <li> <a class="nav" href="#">Tư vấn mua online: 012 3456 7899</a></li>
                                         <li> <a class="nav" href="#">Khiếu nại và bảo hành: 012 3456 7899</a></li>
-                                        <li> <a class="nav" href="#">Email: cskh@beesfashion.vn</a></li>
+                                        <li> <a class="nav" href="#">Email: cskh@noithatvanphong.vn</a></li>
                                         <li> <a class="nav" href="#">Giờ làm việc: 24/7</a></li>
                                     </ul>
                                 </div>
@@ -94,7 +94,7 @@
                 <div class="row">
                     <div class="col-xl-6 col-md-6 col-sm-12">
                         <div class="footer-end">
-                            <h6>Copyright © 2024 Beesfashion.vn All Rights Reserved. </h6>
+                            <h6>Copyright © 2024 noithatvanphong.vn All Rights Reserved. </h6>
                         </div>
                     </div>
                     <div class="col-xl-6 col-md-6 col-sm-12">
@@ -144,102 +144,102 @@
             <ul class="offcanvas-cart">
                 <li>
                     <a href="#"> <img src="{{ asset('assets/images/cart/1.jpg') }}" alt=""></a>
-                    <div>
-                        <h6 class="mb-0">Shirts Men's Clothing</h6>
-                        <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
-                                    id="total">105</span></span></p>
-                        <div class="btn-containter">
-                            <div class="btn-control">
-                                <button class="btn-control__remove" id="btn-remove">&minus;</button>
-                                <div class="btn-control__quantity">
-                                    <div id="quantity-previous">2</div>
-                                    <div id="quantity-current">3</div>
-                                    <div id="quantity-next">4</div>
-                                </div>
-                                <button class="btn-control__add" id="btn-add">+</button>
-                            </div>
-                        </div>
-                    </div>
-                    <i class="iconsax delete-icon" data-icon="trash"></i>
-                </li>
-                <li>
-                    <a href="#"> <img src="{{ asset('assets/images/cart/2.jpg') }}" alt=""></a>
-                    <div>
-                        <h6 class="mb-0">Shirts Men's Clothing</h6>
-                        <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
-                                    id="total1">105</span></span></p>
-                        <div class="btn-containter">
-                            <div class="btn-control">
-                                <button class="btn-control__remove" id="btn-remove1">&minus;</button>
-                                <div class="btn-control__quantity">
-                                    <div id="quantity1-previous">2</div>
-                                    <div id="quantity1-current">3</div>
-                                    <div id="quantity1-next">4</div>
-                                </div>
-                                <button class="btn-control__add" id="btn-add1">+</button>
-                            </div>
-                        </div>
-                    </div>
-                    <i class="iconsax delete-icon" data-icon="trash"></i>
-                </li>
-                <li>
-                    <a href="#"> <img src="{{ asset('assets/images/cart/3.jpg') }}" alt=""></a>
-                    <div>
-                        <h6 class="mb-0">Shirts Men's Clothing</h6>
-                        <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
-                                    id="total2">105</span></span></p>
-                        <div class="btn-containter">
-                            <div class="btn-control">
-                                <button class="btn-control__remove" id="btn-remove2">&minus;</button>
-                                <div class="btn-control__quantity">
-                                    <div id="quantity2-previous">2</div>
-                                    <div id="quantity2-current">3</div>
-                                    <div id="quantity2-next">4</div>
-                                </div>
-                                <button class="btn-control__add" id="btn-add2">+</button>
-                            </div>
-                        </div>
-                    </div>
-                    <i class="iconsax delete-icon" data-icon="trash"></i>
-                </li>
-                <li>
-                    <a href="#"> <img src="{{ asset('assets/images/cart/4.jpg') }}" alt=""></a>
-                    <div>
-                        <h6 class="mb-0">Shirts Men's Clothing</h6>
-                        <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
-                                    id="total3">105</span></span></p>
-                        <div class="btn-containter">
-                            <div class="btn-control">
-                                <button class="btn-control__remove" id="btn-remove3">&minus;</button>
-                                <div class="btn-control__quantity">
-                                    <div id="quantity3-previous">2</div>
-                                    <div id="quantity3-current">3</div>
-                                    <div id="quantity3-next">4</div>
-                                </div>
-                                <button class="btn-control__add" id="btn-add3">+</button>
-                            </div>
-                        </div>
-                    </div>
-                    <i class="iconsax delete-icon" data-icon="trash"></i>
-                </li>
-            </ul>
+    <div>
+        <h6 class="mb-0">Shirts Men's Clothing</h6>
+        <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
+                    id="total">105</span></span></p>
+        <div class="btn-containter">
+            <div class="btn-control">
+                <button class="btn-control__remove" id="btn-remove">&minus;</button>
+                <div class="btn-control__quantity">
+                    <div id="quantity-previous">2</div>
+                    <div id="quantity-current">3</div>
+                    <div id="quantity-next">4</div>
+                </div>
+                <button class="btn-control__add" id="btn-add">+</button>
+            </div>
         </div>
-        <div class="offcanvas-footer">
-            <p>Spend <span>$ 14.81 </span>more and enjoy <span>FREE SHIPPING!</span></p>
-            <div class="footer-range-slider">
-                <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="46"
-                    aria-valuemin="0" aria-valuemax="100">
-                    <div class="progress-bar progress-bar-striped progress-bar-animated theme-default"
-                        style="width: 46%"></div>
+    </div>
+    <i class="iconsax delete-icon" data-icon="trash"></i>
+    </li>
+    <li>
+        <a href="#"> <img src="{{ asset('assets/images/cart/2.jpg') }}" alt=""></a>
+        <div>
+            <h6 class="mb-0">Shirts Men's Clothing</h6>
+            <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
+                        id="total1">105</span></span></p>
+            <div class="btn-containter">
+                <div class="btn-control">
+                    <button class="btn-control__remove" id="btn-remove1">&minus;</button>
+                    <div class="btn-control__quantity">
+                        <div id="quantity1-previous">2</div>
+                        <div id="quantity1-current">3</div>
+                        <div id="quantity1-next">4</div>
+                    </div>
+                    <button class="btn-control__add" id="btn-add1">+</button>
                 </div>
             </div>
-            <div class="price-box">
-                <h6>Total :</h6>
-                <p>$ 49.59 USD</p>
-            </div>
-            <div class="cart-button"> <a class="btn btn_outline" href="cart.html"> View Cart</a><a
-                    class="btn btn_black" href="check-out.html"> Checkout</a></div>
         </div>
+        <i class="iconsax delete-icon" data-icon="trash"></i>
+    </li>
+    <li>
+        <a href="#"> <img src="{{ asset('assets/images/cart/3.jpg') }}" alt=""></a>
+        <div>
+            <h6 class="mb-0">Shirts Men's Clothing</h6>
+            <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
+                        id="total2">105</span></span></p>
+            <div class="btn-containter">
+                <div class="btn-control">
+                    <button class="btn-control__remove" id="btn-remove2">&minus;</button>
+                    <div class="btn-control__quantity">
+                        <div id="quantity2-previous">2</div>
+                        <div id="quantity2-current">3</div>
+                        <div id="quantity2-next">4</div>
+                    </div>
+                    <button class="btn-control__add" id="btn-add2">+</button>
+                </div>
+            </div>
+        </div>
+        <i class="iconsax delete-icon" data-icon="trash"></i>
+    </li>
+    <li>
+        <a href="#"> <img src="{{ asset('assets/images/cart/4.jpg') }}" alt=""></a>
+        <div>
+            <h6 class="mb-0">Shirts Men's Clothing</h6>
+            <p>$35<del>$40</del><span class="btn-cart">$<span class="btn-cart__total"
+                        id="total3">105</span></span></p>
+            <div class="btn-containter">
+                <div class="btn-control">
+                    <button class="btn-control__remove" id="btn-remove3">&minus;</button>
+                    <div class="btn-control__quantity">
+                        <div id="quantity3-previous">2</div>
+                        <div id="quantity3-current">3</div>
+                        <div id="quantity3-next">4</div>
+                    </div>
+                    <button class="btn-control__add" id="btn-add3">+</button>
+                </div>
+            </div>
+        </div>
+        <i class="iconsax delete-icon" data-icon="trash"></i>
+    </li>
+    </ul>
+    </div>
+    <div class="offcanvas-footer">
+        <p>Spend <span>$ 14.81 </span>more and enjoy <span>FREE SHIPPING!</span></p>
+        <div class="footer-range-slider">
+            <div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="46"
+                aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar progress-bar-striped progress-bar-animated theme-default"
+                    style="width: 46%"></div>
+            </div>
+        </div>
+        <div class="price-box">
+            <h6>Total :</h6>
+            <p>$ 49.59 USD</p>
+        </div>
+        <div class="cart-button"> <a class="btn btn_outline" href="cart.html"> View Cart</a><a
+                class="btn btn_black" href="check-out.html"> Checkout</a></div>
+    </div>
     </div> --}}
     <!-- End modal cart right -->
 
@@ -262,28 +262,30 @@
 
                 <h4>Có thể bạn sẽ thích</h4>
                 <div class="row gy-4 ratio_square-2 preemptive-search">
+                    @if(isset($search) && $search!==null)
                     @foreach ($search as $product)
-                        <div class="col-xl-2 col-sm-4 col-6">
-                            <div class="product-box-6">
-                                <div class="img-wrapper">
-                                    <div class="product-image"><a href="{{ route('product.detail', $product->SKU) }}">
-                                            <img class="bg-img"
-                                                src="{{ asset('uploads/products/images/' . $product->active_image) }}"
-                                                alt="product"></a>
-                                    </div>
+                    <div class="col-xl-2 col-sm-4 col-6">
+                        <div class="product-box-6">
+                            <div class="img-wrapper">
+                                <div class="product-image"><a href="{{ route('product.detail', $product->SKU) }}">
+                                        <img class="bg-img"
+                                            src="{{ asset('uploads/products/images/' . $product->active_image) }}"
+                                            alt="product"></a>
                                 </div>
-                                <div class="product-detail">
-                                    <div>
-                                        <a href="{{ route('product.detail', $product->SKU) }}">
-                                            <h6>{{ \Illuminate\Support\Str::limit($product->name, 40) }}</h6>
-                                        </a>
-                                        <p>{{ $product->priceRange }}</p>
+                            </div>
+                            <div class="product-detail">
+                                <div>
+                                    <a href="{{ route('product.detail', $product->SKU) }}">
+                                        <h6>{{ \Illuminate\Support\Str::limit($product->name, 40) }}</h6>
+                                    </a>
+                                    <p>{{ $product->priceRange }}</p>
 
-                                    </div>
                                 </div>
                             </div>
                         </div>
+                    </div>
                     @endforeach
+                    @endif
                 </div>
             </div>
         </div>

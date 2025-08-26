@@ -9079,6 +9079,12 @@ footer .footer-1 .social-icon>li:hover a i {
     text-align: center
 }
 
+#selectAllCheckbox,
+.product_checkbox {
+    transform: scale(1.7);
+    cursor: pointer;
+}
+
 .cart-box {
     align-items: center;
     display: flex;
@@ -9112,7 +9118,7 @@ footer .footer-1 .social-icon>li:hover a i {
 }
 
 .cart-box img {
-    width: 100px
+    width: 60px;
 }
 
 .cart-box a h5 {
@@ -18327,6 +18333,7 @@ body div canvas:first-child {
 
 .blink-border {
     border: 3px solid transparent;
+    padding-top: 10px;
 }
 
 .blink-border-text {
@@ -18334,8 +18341,9 @@ body div canvas:first-child {
 }
 
 .animation-blink-border {
-    border-color: red;
+    border-color: #cca270;
     animation: blink 1s ease-in-out;
+    border-radius: 20px;
 }
 
 @keyframes blink {
@@ -18346,7 +18354,7 @@ body div canvas:first-child {
     }
 
     50% {
-        border-color: red;
+        border-color: #cca270;
     }
 }
 
@@ -19757,6 +19765,7 @@ svg {
     -webkit-user-select: none;
     -moz-user-select: none;
     -ms-user-select: none;
+    white-space: nowrap;
 }
 
 
@@ -19883,15 +19892,12 @@ svg {
 .scroll-container {
     position: relative;
     max-height: 300px;
-    overflow: hidden;
+    /* overflow-x: auto;
+    overflow-y: auto; */
 }
 
 .list-product-scrollbar {
     max-height: 500px;
-    /* Chiều cao tối đa */
-    overflow-y: auto;
-    /* Cuộn dọc */
-    overflow-x: hidden;
-    /* Ẩn cuộn ngang */
-    scrollbar-width: thin;
+    /* overflow-y: auto;
+    overflow-x: auto; */
 }

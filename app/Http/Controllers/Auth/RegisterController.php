@@ -112,6 +112,6 @@ class RegisterController extends Controller
         // Gen lại token cho session
         session()->regenerate();
 
-        return redirect('/')->with('statusSuccess', 'Xác thực email thành công! Chào mừng bạn đến với BeesFashion.');
+        return redirect('/')->with('statusSuccess', 'Xác thực email thành công! Chào mừng bạn đến với nội thất văn phòng.');
     }
 }

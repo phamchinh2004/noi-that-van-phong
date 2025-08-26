@@ -271,7 +271,7 @@ $(document).ready(function () {
             let attributeHtml = `
                 <div class="attribute">
                     <h6 class="p-1">${attribute.name}:</h6>
-                    <ul class="attribute-values">
+                    <ul class="attribute-values row">
                         ${attribute.attribute_values.map(function (value) {
                 const { selectedClass, disabledClass } = getVariantClasses(value, attribute, variants, currentVariantId);
                 return getAttributeHtml(value, attribute, selectedClass, disabledClass);
@@ -387,8 +387,8 @@ $(document).ready(function () {
             `;
         } else {
             return `
-                <li>
-                    <button type="button" class="btn-variant m-2 ${selectedClass} ${disabledClass}" style="width: 60px;height: 35px;"
+                <li class="col-auto">
+                    <button type="button" class="btn-variant m-2 ${selectedClass} ${disabledClass}" 
                         data-attribute-id="${attribute.id}" data-value-id="${value.id}">
                         ${value.name}
                     </button>

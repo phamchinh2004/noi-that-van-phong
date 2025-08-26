@@ -222,18 +222,18 @@ function displayProductDetailsInModal(product) {
             <div class="attribute-section">
                 <p>${attribute.name}</p>
                 <div class="attribute_group ${attribute.type}" data-id="${attribute.id}">
-                    <ul class="${attribute.type}-variant">`;
+                    <ul class="${attribute.type}-variant row">`;
 
         attribute.attribute_values.forEach((value) => {
             if (attribute.type === 'color') {
                 html += `
-                    <li class="attribute_item able" title="${value.name}" 
+                    <li class="attribute_item able col-auto" title="${value.name}" 
                         style="background-color: ${value.value};" 
                         data-id="${value.id}">
                     </li>`;
             } else {
                 html += `
-                    <li class="attribute_item able" title="${value.name}" 
+                    <li class="attribute_item able col-auto" title="${value.name}" 
                         data-id="${value.id}">
                         ${value.name}
                     </li>`;

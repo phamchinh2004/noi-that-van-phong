@@ -18,8 +18,8 @@
                             @foreach ($slider->banner_images as $key => $banner_image)
                                 <div class="carousel-item {{ $loop->first ? 'active' : '' }}">
                                     <div class="row">
-                                        <a href="#">
-                                            <img class="img-fluid"
+                                        <a href="#" class="d-flex justify-content-center">
+                                            <img class="w-75"
                                                 src="{{ asset('uploads/banners/images/id_' . $slider->id . '/' . $banner_image->file_name) }}"
                                                 alt="Banner Image">
                                         </a>
@@ -49,12 +49,12 @@
                     <!-- Carousel Controls -->
                     <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel"
                         data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="carousel-control-prev-icon" style="background-color: black;" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
                     <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel"
                         data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="carousel-control-next-icon" style="background-color: black;" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
 
@@ -154,7 +154,7 @@
         <section class="section-t-space">
             <div class="custom-container container product-contain">
                 <div class="title">
-                    <h3 class="fw-semibold">HOT BEESFASHION</h3>
+                    <h3 class="fw-semibold">HOT PRODUCTS</h3>
 
                 </div>
                 <div class="row trending-products">
@@ -188,6 +188,7 @@
                                     <div class="tab-pane fade show active" id="features-products" role="tabpanel"
                                         tabindex="0">
                                         <div class="row g-4">
+                                            @if($products!==null)
                                             @foreach ($products as $product)
                                                 <div class="col-xxl-3 col-md-4 col-6 position-relative">
                                                     <div class="product-box">
@@ -292,6 +293,7 @@
                                                     </div>
                                                 </div>
                                             @endforeach
+                                            @endif
                                         </div>
                                     </div>
                                     <!-- Sản phẩm mới -->
@@ -529,74 +531,6 @@
         </section>
         <!-- End Fashikart specials -->
 
-        <!-- Product advertising -->
-        <section class="section-t-space mb-4">
-            <div class="custom-container container best-seller">
-                <div class="row">
-                    <div class="col-xl-9">
-                        <div class="row g-4">
-                            <div class="col-md-5">
-                                <div class="best-seller-img ratio_square-3"><a href="{{ route('product') }}"> <img
-                                            class="bg-img"
-                                            src="{{ asset('assets/images/layout-4/main-category/1.png') }}"
-                                            alt=""></a>
-                                </div>
-                            </div>
-                            <div class="col-md-7 ratio_landscape">
-                                <div class="style-content">
-                                    <h6>PHONG CÁCH CỦA BẠN</h6>
-                                    <h2>Tạo phiên bản mới của bạn</h2>
-                                    <h4>Về mua hàng thời trang trực tuyến</h4>
-                                    <div class="link-hover-anim underline">
-                                        <a class="btn btn_underline link-strong link-strong-unhovered"
-                                            href="{{ route('product') }}">
-                                            BỘ SƯU TẬP
-                                        </a>
-                                        <a class="btn btn_underline link-strong link-strong-hovered"
-                                            href="{{ route('product') }}">
-                                            BỘ SƯU TẬP
-                                        </a>
-                                    </div>
-                                </div>
-                                <a href="{{ route('product') }}"> <img class="bg-img"
-                                        src="{{ asset('assets/images/layout-4/main-category/2.jpg') }}"
-                                        alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3 d-none d-xl-block">
-                        <div class="best-seller-box">
-                            <div class="offer-banner">
-                                <a href="#">
-                                    <h2>Extra 10% OFF</h2>
-                                    <span> </span>
-                                    <p>Giảm giá của thương hiệu thiết kế trực tuyến trong thời gian có hạn</p>
-                                    <div class="btn">
-                                        <h6>Sử dụng mã: <span>KHUTRD***</span></h6>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="best-seller-content">
-                                <h3>Làm cho bạn trông thoải mái và sang trọng</h3>
-                                <span> </span>
-                                <div class="link-hover-anim underline">
-                                    <a class="btn btn_underline link-strong link-strong-unhovered"
-                                        href="{{ route('product') }}">
-                                        BỘ SƯU TẬP
-                                    </a>
-                                    <a class="btn btn_underline link-strong link-strong-hovered"
-                                        href="{{ route('product') }}">
-                                        BỘ SƯU TẬP
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- End Product advertising -->
-
         <!-- Trending Products -->
         <section class="section-t-space mb-4">
             <div class="custom-container container product-contain">
@@ -605,6 +539,7 @@
                 </div>
                 <div class="swiper fashikart-slide">
                     <div class="swiper-wrapper trending-products ratio_square">
+                        @if($productTrending!==null)
                         @foreach ($productTrending as $product)
                             <div class="swiper-slide product-box">
                                 <div class="img-wrapper">
@@ -690,6 +625,7 @@
                                 </div>
                             </div>
                         @endforeach
+                        @endif
                     </div>
                     <div class="swiper-button-prev"></div>
                     <div class="swiper-button-next"></div>
@@ -697,98 +633,6 @@
             </div>
         </section>
         <!-- End Trending Products -->
-
-        <!-- Blog -->
-        <section class="section-t-space">
-            <div class="custom-container container">
-                <div class="title">
-                    <h3 class="fw-semibold">BÀI VIẾT MỚI</h3>
-                    <svg>
-                        <use href="{{ asset('assets/images/user/icon-sprite.svg#zigzag') }}"></use>
-                    </svg>
-                </div>
-                <div class="swiper blog-slide">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <div class="blog-main">
-                                <div class="blog-box ratio3_2"><a class="blog-img" href="#"><img class="bg-img"
-                                            src="{{ asset('assets/images/blog/layout-4/1.jpg') }}" alt=""></a>
-                                </div>
-                                <div class="blog-txt">
-                                    <p>Bởi: Admin / 26th aug 2020</p>
-                                    <a href="#">
-                                        <h5>Nhiều gói xuất bản trên máy tính để bàn và trình chỉnh sửa trang...</h5>
-                                    </a>
-                                    <div class="link-hover-anim underline">
-                                        <a class="btn btn_underline link-strong link-strong-unhovered" href="#">
-                                            Đọc Thêm
-                                        </a>
-                                        <a class="btn btn_underline link-strong link-strong-hovered" href="#">
-                                            Đọc Thêm
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide blog-main">
-                            <div class="blog-box ratio_55"><a class="blog-img" href="#"><img class="bg-img"
-                                        src="{{ asset('assets/images/blog/layout-4/2.jpg') }}" alt=""></a></div>
-                            <div class="blog-txt">
-                                <p>Bởi: Admin / 26th aug 2020</p>
-                                <a href="#">
-                                    <h5>Nhiều gói xuất bản trên máy tính để bàn và trình chỉnh sửa trang...</h5>
-                                </a>
-                                <div class="link-hover-anim underline">
-                                    <a class="btn btn_underline link-strong link-strong-unhovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                    <a class="btn btn_underline link-strong link-strong-hovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide blog-main">
-                            <div class="blog-box ratio3_2"><a class="blog-img" href="#"><img class="bg-img"
-                                        src="{{ asset('assets/images/blog/layout-4/3.jpg') }}" alt=""></a></div>
-                            <div class="blog-txt">
-                                <p>Bởi: Admin / 26th aug 2020</p>
-                                <a href="#">
-                                    <h5>Nhiều gói xuất bản trên máy tính để bàn và trình chỉnh sửa trang...</h5>
-                                </a>
-                                <div class="link-hover-anim underline">
-                                    <a class="btn btn_underline link-strong link-strong-unhovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                    <a class="btn btn_underline link-strong link-strong-hovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide blog-main">
-                            <div class="blog-box ratio_55"><a class="blog-img" href="#"><img class="bg-img"
-                                        src="{{ asset('assets/images/blog/layout-4/4.jpg') }}" alt=""></a></div>
-                            <div class="blog-txt">
-                                <p>By: Admin / 26th aug 2020</p>
-                                <a href="#">
-                                    <h5>Nhiều gói xuất bản trên máy tính để bàn và trình chỉnh sửa trang...</h5>
-                                </a>
-                                <div class="link-hover-anim underline">
-                                    <a class="btn btn_underline link-strong link-strong-unhovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                    <a class="btn btn_underline link-strong link-strong-hovered" href="#">
-                                        Đọc Thêm
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- End blog -->
 
         <!-- Thương hiệu -->
         <section class="section-b-space">

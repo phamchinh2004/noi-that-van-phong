@@ -19,6 +19,7 @@ use Carbon\Carbon;
 use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Str;
 
 class ProductController extends Controller
 {
@@ -31,19 +32,7 @@ class ProductController extends Controller
     }
     function convertToSlug($str)
     {
-        // Loại bỏ dấu và chuyển thành chữ thường
-        $str = iconv('UTF-8', 'ASCII//TRANSLIT', $str);  // Loại bỏ dấu
-
-        // Thay thế các ký tự không phải chữ và số thành dấu "-"
-        $str = preg_replace('/[^a-zA-Z0-9]+/', '-', $str);
-
-        // Chuyển chuỗi thành chữ thường
-        $str = strtolower($str);
-
-        // Loại bỏ dấu "-" thừa ở đầu và cuối chuỗi
-        $str = trim($str, '-');
-
-        return $str;
+        return Str::slug($str, '-', 'vi');
     }
     public function index()
     {
@@ -102,8 +91,15 @@ class ProductController extends Controller
         $productId = $request['id'];
         $checkProduct = Product::find($productId);
         if ($checkProduct) {
-            $checkProduct->is_active = $checkProduct->is_active == 1 ? 0 : 1;
+            $checkProduct->is_active = !$checkProduct->is_active;
             $checkProduct->save();
+            $getAllProductVariations = Product_variant::where('product_id', $checkProduct->id)->get();
+            if ($getAllProductVariations) {
+                foreach ($getAllProductVariations as $item) {
+                    $item->is_active = $checkProduct->is_active;
+                    $item->save();
+                }
+            }
             if ($checkProduct->is_active == 1) {
                 return $this->returnRedirectRouteWithMessage('admin.products.index.inactive', '', 'statusSuccess', 'Thay đổi trạng thái thành công!');
             } else {
@@ -480,7 +476,7 @@ class ProductController extends Controller
             $productStar = $starRatingOfMultipleProductVariants > 0 ? $starRatingOfMultipleProductVariants : 0;
             // dd($starRatingOfMultipleProductVariants);
         }
-        if ($productDetail->product_variants) {
+        if ($productDetail && $productDetail->product_variants) {
             $totalProfit = 0;
             foreach ($productDetail->product_variants as $variant) {
                 $totalProfitPerItem = 0;
