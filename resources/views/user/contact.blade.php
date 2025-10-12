@@ -52,7 +52,7 @@
                                 <div class="icon-box"><i class="iconsax" data-icon="location"></i></div>
                                 <div class="contact-box">
                                     <h6>Địa Chỉ Khác</h6>
-                                    <p>ĐH Đông Á Hà Nội</p>
+                                    <p>ĐH Công Nghệ Đông Á</p>
                                 </div>
                             </div>
                         </div>
@@ -61,7 +61,7 @@
                                 <div class="icon-box"> <i class="iconsax" data-icon="map-1"></i></div>
                                 <div class="contact-box">
                                     <h6>Văn Phòng</h6>
-                                    <p>ĐH Đông Á</p>
+                                    <p>ĐH Công Nghệ Đông Á</p>
                                 </div>
                             </div>
                         </div>

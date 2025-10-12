@@ -540,15 +540,15 @@ function load_orders(list_orders, status_order = 0) {
                     cancelOrder.textContent = 'Hủy';
                     controlList.appendChild(cancelOrder);
                 } else if (status_order == 3) {
-                    let cancelOrder = document.createElement('span');
-                    cancelOrder.classList.add('text-danger', 'btn_cancel_order', 'no-select');
-                    cancelOrder.setAttribute('data-bs-toggle', 'modal');
-                    cancelOrder.setAttribute('data-bs-target', '#cancel-order-modal');
-                    cancelOrder.setAttribute('title', 'Hủy');
-                    cancelOrder.setAttribute('tabindex', '0');
-                    cancelOrder.setAttribute('data-id', order_item['id']);
-                    cancelOrder.textContent = 'Hủy';
-                    controlList.appendChild(cancelOrder);
+                    // let cancelOrder = document.createElement('span');
+                    // cancelOrder.classList.add('text-danger', 'btn_cancel_order', 'no-select');
+                    // cancelOrder.setAttribute('data-bs-toggle', 'modal');
+                    // cancelOrder.setAttribute('data-bs-target', '#cancel-order-modal');
+                    // cancelOrder.setAttribute('title', 'Hủy');
+                    // cancelOrder.setAttribute('tabindex', '0');
+                    // cancelOrder.setAttribute('data-id', order_item['id']);
+                    // cancelOrder.textContent = 'Hủy';
+                    // controlList.appendChild(cancelOrder);
 
                     let confirmOrder = document.createElement('span');
                     confirmOrder.classList.add('btn_confirm_done_order', 'no-select');

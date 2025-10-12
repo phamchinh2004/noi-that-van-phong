@@ -62,7 +62,7 @@
                         <div class="col-md-6">
                             <label for="quantity" class="form-label">Số Lượng</label>
                             <input type="number" class="form-control form-control-sm" name="quantity" id="quantity"
-                                value="{{ $vouchers->amount }}">
+                                value="{{ $vouchers->quantity }}">
                             @error('quantity')
                                 <div class="text-danger">{{ $message }}</div>
                             @enderror

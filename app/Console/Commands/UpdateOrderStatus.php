@@ -23,14 +23,16 @@ class UpdateOrderStatus extends Command
      *
      * @var string
      */
-    protected $description =  'Cập nhật trạng thái đơn hàng từ Vận chuyển sang Hoàn thành sau 15 ngày';
+    protected $description =  'Cập nhật trạng thái đơn hàng từ Vận chuyển sang Hoàn thành sau 2 ngày';
 
     /**
      * Execute the console command.
      */
+    // Tự động cập nhật trạng thái đơn hàng nếu không bấm nút "đã nhận dược hàng"
     public function handle()
     {
-        $sevenDaysAgo = Carbon::now()->subDays(7);
+        // $sevenDaysAgo = Carbon::now()->subDays(2);
+        $sevenDaysAgo = now()->subSeconds(30);
 
         // Lấy trạng thái "Shipping"
         $shipping_status = Status::where('name', "Shipping")->first();
@@ -38,7 +40,8 @@ class UpdateOrderStatus extends Command
             $this->error("Không tìm thấy trạng thái 'Shipping'.");
             return;
         }
-
+        $this->info("Bây giờ là: " . now());
+        $this->info("Giới hạn thời gian: " . $sevenDaysAgo);
         // Lấy trạng thái "Completed" hoặc tạo mới nếu không có
         $completed_status = Status::firstOrCreate(['name' => "Completed"]);
 

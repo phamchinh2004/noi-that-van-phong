@@ -154,16 +154,18 @@ class OrderController extends Controller
         if ($order) {
 
             $existingCancelledStatus = $order->status_orders()->where('status_id', 5)->first();
+            $existingShippingStatus = $order->status_orders()->where('status_id', 3)->first();
 
             // Thêm bản ghi trạng thái "Shipping" (status_id = 3)
-            if (!$existingCancelledStatus) {
-                $order->status_orders()->create(['status_id' => 3]);
+            if ($existingCancelledStatus) {
+                return redirect()->route('admin.orders.index')->with('statusError', 'Đơn hàng đã bị hủy');
+            } else if ($existingShippingStatus) {
+                return redirect()->route('admin.orders.index')->with('statusWarning', 'Đơn hàng đã được xác nhận');
             }
+            $order->status_orders()->create(['status_id' => 3]);
 
             return redirect()->route('admin.orders.index')->with('statusSuccess', 'Đơn hàng đã được gửi đi');
         }
-
-        return redirect()->route('admin.orders.index')->with('statusError', 'Đơn hàng đã bị hủy');
     }
     // TAB Chờ xác nhận
     public function cancelOrder(Request $request, string $id)

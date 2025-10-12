@@ -11,7 +11,7 @@
                             <ul>
                                 <li>
                                     <i class="iconsax" data-icon="location"></i>
-                                    <h6>Tòa nhà Đại Học Đông Á, Trịnh Văn Bô, Xuân Phương, Nam Từ Liêm, Hà Nội</h6>
+                                    <h6>Tòa nhà Đại Học Công Nghệ Đông Á, Trịnh Văn Bô, Xuân Phương, Nam Từ Liêm, Hà Nội</h6>
                                 </li>
                                 <li>
                                     <i class="iconsax" data-icon="phone-calling"></i>

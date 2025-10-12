@@ -138,7 +138,7 @@ class User extends Authenticatable
         } elseif ($totalSpent < 10000000) {
             return 'Vàng';
         } else {
-            return 'Kinh cương';
+            return 'Kim cương';
         }
     }
 
